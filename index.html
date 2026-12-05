@@ -1,0 +1,780 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Christopher 与 Haiying — 预留日期</title>
+<meta name="description" content="Christopher 与 Haiying 将于 2027 年 12 月 6 日星期一在泰国清迈举行婚礼，诚邀您与我们一起踏上这段旅程" />
+<meta property="og:title" content="Christopher and Haiying - Save the Date" />
+<meta property="og:description" content="Christopher 和 Haiying 将于 2027年12月6日星期一在泰国清迈结婚 - 欢迎加入我们的旅程" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://thehoneymochi.github.io/christopher-and-haiying-save-the-date-mandarin/" />
+<meta property="og:image" content="https://thehoneymochi.github.io/christopher-and-haiying-save-the-date-mandarin/preview.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Christopher and Haiying - Save the Date" />
+<meta name="twitter:description" content="Christopher 和 Haiying 将于 2027年12月6日星期一在泰国清迈结婚 - 欢迎加入我们的旅程" />
+<meta name="twitter:image" content="https://thehoneymochi.github.io/christopher-and-haiying-save-the-date-mandarin/preview.jpg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700;900&family=Noto+Sans+SC:wght@400;500;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#faf5ea; --bg-soft:#faf5ea; --ink:#33261a; --ink-soft:#6b5744;
+    --red:#8e1f1f; --red-deep:#6f1414; --gold:#a8842f; --gold-soft:#c9a86a;
+    --line:#dcc9a3; --cream-text:#f7ecd4;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#221812; --bg-soft:#221812; --ink:#f2e7d3; --ink-soft:#cbb694;
+      --red:#c0453e; --red-deep:#8e1f1f; --gold:#c9a86a; --gold-soft:#a8842f; --line:#57432c;
+    }
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth; overflow-x:clip; background:var(--bg);}
+  body{margin:0; overflow-x:clip; background:var(--bg); color:var(--ink);
+    font-family:"Noto Serif SC","Songti SC","STSong","SimSun",serif;
+    font-size:18px; line-height:1.75; -webkit-font-smoothing:antialiased;}
+  h1,h2,h3,.display{font-family:"Noto Serif SC","Songti SC","STSong",serif;}
+  .latin{font-family:"Cormorant Garamond","Noto Serif SC",serif;}
+  img{max-width:100%; display:block;}
+  a{color:var(--red);}
+  button{min-height:44px;}
+  .dh{font-family:"Songti SC","STSong","SimSun",serif;}
+
+  /* ---------- 信封封面 ---------- */
+  .cover{position:fixed; inset:0; z-index:60; overflow:hidden;
+    background-color:#7d1712; background-image:url("assets/img-ae316b64be79.jpg");
+    background-size:cover; background-position:center;
+    display:flex; align-items:center; justify-content:center;
+    padding:24px 0 64px; transition:opacity .8s ease, visibility .8s; perspective:1500px;}
+  .cover::before{content:""; position:absolute; inset:0; z-index:0; pointer-events:none;
+    background:radial-gradient(ellipse 95% 75% at 92% 2%, rgba(255,243,214,.6) 0%, rgba(255,243,214,.16) 42%, rgba(255,243,214,0) 68%),
+    linear-gradient(225deg, rgba(255,246,224,.14) 0%, rgba(24,18,12,0) 46%, rgba(24,18,12,.3) 100%);}
+  .cover.opened{opacity:0; visibility:hidden; pointer-events:none;}
+  .env-scene{position:relative; flex:0 0 auto; width:min(100vw,680px,calc((100dvh - 110px)*1.5));
+    aspect-ratio:3/2; container-type:inline-size; perspective:1700px; perspective-origin:50% 22%; z-index:1;
+    box-shadow:-38px 46px 64px rgba(38,5,4,.58), -12px 18px 26px rgba(38,5,4,.42);
+    transform:rotateX(3.5deg) rotateY(-2.5deg); transform-style:preserve-3d;}
+  .env-edge{position:absolute; inset:0; z-index:0; background:#d8c69c; transform:translate(-3px,3px);}
+  .env-scene::after{content:""; position:absolute; inset:0; z-index:8; pointer-events:none;
+    background:radial-gradient(115% 90% at 100% 0%, rgba(255,247,224,.3) 0%, rgba(255,247,224,0) 52%);}
+  .paper{background-color:#f4ecd8; background-image:url("assets/img-bdd675b9f3aa.jpg"); background-size:cover; background-position:center; background-repeat:no-repeat;}
+  .env-back{position:absolute; inset:0; z-index:1; background-color:#efe4cb; background-image:url("assets/img-bdd675b9f3aa.jpg"); background-size:cover; background-position:center; filter:brightness(.97);}
+  .letter{position:absolute; left:7%; right:7%; top:9%; bottom:9%; background:#faf5ea; border:1px solid var(--line);
+    box-shadow:0 10px 34px rgba(84,54,20,.28); z-index:2; display:flex; flex-direction:column; align-items:center; justify-content:center;
+    padding:18px; text-align:center; transform:translateY(4%) scale(.97);
+    transition:transform 1.15s cubic-bezier(.22,.8,.3,1), box-shadow 1.15s ease;}
+  .letter .l-save{letter-spacing:.35em; font-size:.72rem; color:var(--gold); margin:0 0 6px;}
+  .letter .l-names{font-family:"Cormorant Garamond","Noto Serif SC",serif; font-size:clamp(1.3rem,6vw,2rem); font-weight:600; line-height:1.2; margin:0; color:#33261a;}
+  .letter .l-names .amp{color:var(--red); font-style:italic;}
+  .letter .l-date{font-size:.98rem; color:#6b5744; margin:8px 0 0; line-height:1.6;}
+  .letter .l-dh{color:var(--red); font-size:1.25rem; margin-top:8px;}
+  .env-scene.letter-out .letter{transform:translateY(-46%) scale(1);}
+  .env-scene.letter-free .letter{transform:translateY(-4%) scale(1.05); z-index:6; box-shadow:0 24px 54px rgba(84,54,20,.35);}
+  .env-pocket{position:absolute; inset:0; z-index:3; clip-path:polygon(0 100%,100% 100%,50% 62%); filter:brightness(.99) drop-shadow(0 -3px 10px rgba(84,54,20,.22));}
+  .env-pocket-shade{position:absolute; inset:0; z-index:3; pointer-events:none; clip-path:polygon(0 100%,100% 100%,50% 62%);
+    background:linear-gradient(115deg, rgba(84,54,20,.10) 0%, transparent 34%, transparent 66%, rgba(84,54,20,.12) 100%);}
+  .env-side{position:absolute; inset:0; z-index:3; pointer-events:none;}
+  .env-side-left{clip-path:polygon(0 0,0 100%,50% 62%); filter:brightness(.975) drop-shadow(2px 1px 4px rgba(84,54,20,.18));}
+  .env-side-right{clip-path:polygon(100% 0,100% 100%,50% 62%); filter:brightness(.985) drop-shadow(-2px 1px 4px rgba(84,54,20,.18));}
+  .flap-wrap{position:absolute; left:0; right:0; top:0; height:62%; z-index:5; transform-origin:50% 0%; transform-style:preserve-3d; transition:transform 1.3s cubic-bezier(.5,.02,.22,1); will-change:transform;}
+  .env-scene.flap-open .flap-wrap{transform:rotateX(180deg);}
+  .env-scene.flap-behind .flap-wrap{z-index:1;}
+  .flap-face{position:absolute; inset:0; clip-path:polygon(0 0,100% 0,50% 100%); backface-visibility:hidden; -webkit-backface-visibility:hidden;}
+  .flap-front{background-color:#f4ecd8;
+    background-image:linear-gradient(168deg, rgba(255,252,240,.12) 0%, rgba(84,54,20,.05) 78%, rgba(84,54,20,.10) 100%), url("assets/img-bdd675b9f3aa.jpg");
+    background-size:100% 100%,100% 161.3%; background-position:center, top center; background-repeat:no-repeat;
+    filter:drop-shadow(0 10px 14px rgba(74,50,20,.34)); transition:filter 1.3s cubic-bezier(.5,.02,.22,1);}
+  .env-scene.flap-open .flap-front{filter:drop-shadow(0 22px 32px rgba(84,54,20,0));}
+  .flap-names{position:absolute; left:50%; top:9%; transform:translateX(-50%); width:62%; text-align:center; color:#3a2b1a; pointer-events:none; backface-visibility:hidden; -webkit-backface-visibility:hidden;}
+  .flap-names .fn-names{font-family:"Cormorant Garamond","Noto Serif SC",serif; font-weight:600; font-size:3.9cqw; line-height:1.2; margin:0; color:#38291a;}
+  .flap-names .amp{color:var(--red); font-style:italic; font-weight:500;}
+  .flap-names .fn-when{font-size:2cqw; color:#5f4a33; margin:5px 0 0;}
+  .flap-back{transform:rotateX(180deg); clip-path:polygon(0 100%,100% 100%,50% 0); background-color:#efe4cb; background-image:url("assets/img-bdd675b9f3aa.jpg"); background-size:100% 161.3%; background-position:bottom center; background-repeat:no-repeat; filter:brightness(.93);}
+  .env-folds{position:absolute; inset:0; z-index:4; pointer-events:none;}
+  .env-folds svg{width:100%; height:100%; display:block;}
+  .flap-under-shadow{position:absolute; left:4%; right:4%; top:2%; height:58%; z-index:4; pointer-events:none; border-radius:50% 50% 48% 52%/62% 62% 38% 38%;
+    background:radial-gradient(ellipse 72% 88% at 50% 18%, rgba(38,22,10,.52) 0%, rgba(38,22,10,.32) 42%, rgba(38,22,10,.12) 68%, rgba(38,22,10,0) 82%);
+    filter:blur(26px); transform:translate(0,4px) scale(.72,.42); transform-origin:50% 0%; opacity:.3;
+    transition:transform 1.3s cubic-bezier(.5,.02,.22,1), opacity 1.3s cubic-bezier(.5,.02,.22,1), filter 1.3s ease; will-change:transform,opacity,filter;}
+  .env-scene.flap-open .flap-under-shadow{opacity:.92; transform:translate(-30px,30px) scale(1.04,1); filter:blur(32px);}
+  .env-scene.letter-out .flap-under-shadow{opacity:0;}
+  .env-scene.letter-free .flap-under-shadow{opacity:0; transform:translate(-18px,20px) scale(.94,.82); filter:blur(38px);}
+  .flap-cast-shadow{position:absolute; left:6%; right:6%; top:-54%; height:54%; z-index:0; pointer-events:none; border-radius:50%;
+    background:radial-gradient(ellipse 68% 82% at 50% 92%, rgba(30,6,4,.5) 0%, rgba(30,6,4,.28) 48%, rgba(30,6,4,0) 78%);
+    filter:blur(28px); transform:translate(0,10px) scale(.7,.5); transform-origin:50% 100%; opacity:0;
+    transition:transform 1.3s cubic-bezier(.5,.02,.22,1), opacity 1.3s cubic-bezier(.5,.02,.22,1), filter 1.3s ease; will-change:transform,opacity,filter;}
+  .env-scene.flap-open .flap-cast-shadow{opacity:.85; transform:translate(-34px,16px) scale(1.02,1); filter:blur(34px);}
+  .env-scene.letter-out .flap-cast-shadow,.env-scene.letter-free .flap-cast-shadow{opacity:0;}
+  .seal-half{width:20cqw; height:19cqw; opacity:0; pointer-events:none; filter:drop-shadow(0 4px 8px rgba(74,13,13,.35));}
+  .seal-half img{width:100%; height:100%; display:block;}
+  .env-scene.cracking .seal-half{opacity:1;}
+  .seal-half-top{position:absolute; left:50%; bottom:0; z-index:2; transform:translate(-50%,50%); backface-visibility:hidden; -webkit-backface-visibility:hidden;}
+  .env-names{position:absolute; left:16px; right:16px; top:75%; z-index:4; text-align:center; color:#4a3826; pointer-events:none; transition:opacity .4s ease;}
+  .env-names h1{font-size:4.6cqw; line-height:1.25; margin:0; font-weight:600; color:#3a2b1a;}
+  .env-names .amp{color:var(--red); font-style:italic; font-weight:500;}
+  .env-names .n-when{font-size:2.5cqw; color:#6b5744; margin:4px 0 0;}
+  .env-scene.opening .env-names{opacity:0;}
+  .seal{position:absolute; left:50%; top:62%; transform:translate(-50%,-50%); z-index:7; width:20cqw; height:19cqw; min-width:76px; min-height:72px; border:none; cursor:pointer; background:transparent; padding:0; transition:opacity .3s ease;}
+  .seal:focus-visible{outline:2px solid var(--red); outline-offset:4px;}
+  .seal-wax{position:absolute; inset:0; display:block; filter:drop-shadow(0 10px 16px rgba(74,13,13,.45));}
+  .seal-wax img{width:100%; height:100%; display:block;}
+  .env-scene.cracking .seal-wax{animation:sealShake .5s ease;}
+  @keyframes sealShake{0%,100%{transform:rotate(0)}25%{transform:rotate(-2.5deg) scale(1.02)}60%{transform:rotate(2deg) scale(1.03)}}
+  .env-scene.flap-open .seal{opacity:0; pointer-events:none;}
+  .seal-hint{position:absolute; left:16px; right:16px; bottom:-54px; z-index:7; text-align:center; color:#f7ecd4; margin:0; font-size:1rem;
+    text-shadow:0 1px 10px rgba(16,11,6,.75), 0 0 2px rgba(16,11,6,.6); transition:opacity .4s;}
+  .env-scene.opening .seal-hint{opacity:0;}
+
+  /* ---------- 版式 ---------- */
+  .wrap{max-width:1060px; margin:0 auto; padding:0 18px;}
+  main{background:var(--bg);}
+  section{padding:52px 0 8px; background:var(--bg); margin:0;}
+  .kicker{letter-spacing:.35em; font-size:.78rem; color:var(--gold); text-align:center; margin:0 0 8px; font-weight:600;}
+  h2.title{font-size:2.05rem; text-align:center; margin:0 0 10px; font-weight:700; line-height:1.3;}
+  .rule{display:flex; align-items:center; gap:12px; max-width:340px; margin:14px auto 26px;}
+  .rule::before,.rule::after{content:""; flex:1; height:1px; background:var(--gold-soft);}
+  .rule span{color:var(--red); font-size:1.05rem;}
+  .lead{text-align:center; max-width:640px; margin:0 auto; color:var(--ink-soft); font-size:1.05rem;}
+  .bleed{width:100vw; position:relative; left:50%; margin-left:-50vw; margin-right:-50vw;}
+
+  /* ---------- 主视觉 ---------- */
+  .hero{padding:0;}
+  .hero figure{margin:0; position:relative;}
+  .hero img{width:100%; height:min(94svh,820px); object-fit:cover; object-position:center 28%;}
+  .hero-veil{position:absolute; inset:0; background:linear-gradient(to top, rgba(26,12,6,.84) 0%, rgba(26,12,6,.3) 42%, rgba(26,12,6,0) 68%);}
+  .hero-overlay{position:absolute; left:0; right:0; bottom:0; z-index:2; text-align:center; color:var(--cream-text); padding:0 20px 84px;}
+  .hero-overlay .save{letter-spacing:.4em; font-size:.78rem; color:#e8cf96; margin:0 0 10px;}
+  .hero-overlay h1{font-size:2rem; line-height:1.3; margin:0; font-weight:700; color:#fdf6e3;}
+  .hero-overlay .amp{color:#e79a8f; font-style:italic;}
+  .hero-overlay .date{font-size:1.15rem; margin:12px 0 0; color:#fdf6e3;}
+  .hero-overlay .place{color:#e8d9b8; margin:2px 0 0;}
+  .note{background:var(--bg); border:1px solid var(--line); border-radius:22px; padding:24px 22px; max-width:720px; margin:26px auto 0; text-align:center; position:relative; z-index:3;}
+  .note strong{color:var(--red);}
+
+  /* ---------- 倒计时 ---------- */
+  .countdown{display:flex; justify-content:center; gap:clamp(14px,5vw,44px); flex-wrap:wrap; margin-top:8px;}
+  .cd-cell{min-width:64px; padding:6px 4px 2px; text-align:center;}
+  .cd-num{font-family:"Cormorant Garamond",serif; font-size:2.1rem; font-weight:700; line-height:1; color:var(--red-deep); font-variant-numeric:lining-nums tabular-nums;}
+  @media (prefers-color-scheme: dark){.cd-num{color:var(--gold-soft);}}
+  .cd-lab{letter-spacing:.3em; font-size:.72rem; color:var(--ink-soft); margin-top:8px;}
+
+  /* ---------- 爱情故事 ---------- */
+  .story-text{max-width:680px; margin:0 auto;}
+  .story-text p{margin:0 0 16px;}
+  .photo-band{position:relative; margin-top:0; margin-bottom:0;}
+  .photo-band img{width:100%; height:min(78svh,640px); object-fit:cover;}
+  .photo-band .pb-veil{position:absolute; inset:0; background:linear-gradient(to top, rgba(26,12,6,.82), rgba(26,12,6,.05) 55%);}
+  .photo-band.text-top .pb-veil{background:linear-gradient(to bottom, rgba(26,12,6,.85), rgba(26,12,6,.45) 42%, rgba(26,12,6,.05) 68%);}
+  .photo-band.text-top .pb-text{top:15%; bottom:auto; padding:24px 22px;}
+  .photo-band .pb-text{position:absolute; left:0; right:0; bottom:0; z-index:2; color:var(--cream-text); text-align:center; padding:24px 22px 28px;}
+  .photo-band .pb-text .cap{font-size:1rem; margin:0; opacity:.95;}
+  .photo-band .pb-text .big{font-size:1.55rem; font-weight:700; line-height:1.4; margin:0 auto 6px; max-width:560px; color:#fdf6e3;}
+  .photo-band.tall img{height:min(88svh,720px);}
+
+  /* ---------- 行程一览 ---------- */
+  .journey{margin:0; padding:56px 0 44px; background-image:url("assets/img-f615285e0813.jpg"); background-size:cover; background-position:center 72%; position:relative;}
+  .journey::before{content:""; position:absolute; inset:0; background:linear-gradient(rgba(250,245,234,.94), rgba(250,245,234,.84));}
+  @media (prefers-color-scheme: dark){.journey::before{background:linear-gradient(rgba(34,24,18,.94), rgba(34,24,18,.9));}}
+  .journey .wrap{position:relative; z-index:1;}
+  .timeline{max-width:640px; margin:0 auto; list-style:none; padding:0;}
+  .timeline li{display:flex; gap:16px; padding:15px 4px; border-bottom:1px solid var(--line); align-items:baseline;}
+  .timeline li:last-child{border-bottom:none;}
+  .tl-date{flex:0 0 118px; font-weight:700; font-size:1rem; line-height:1.4; color:var(--red);}
+  .tl-what{color:var(--ink);}
+  .tl-what small{display:block; color:var(--ink-soft); font-size:.9rem;}
+  .footnotes{max-width:640px; margin:16px auto 0; color:var(--ink-soft); font-size:.93rem; text-align:center;}
+  .footnotes p{margin:4px 0;}
+
+  /* ---------- 五段旅程 ---------- */
+  .legs{display:grid; gap:0; width:100%; margin:0;}
+  .leg{background:var(--bg); padding:52px 24px 0; position:relative; border-top:2px solid var(--gold-soft); display:flex; flex-direction:column; height:1160px;}
+  @media (max-width:400px){.leg{height:1240px;}}
+  @media (min-width:760px){.leg{height:940px; padding-top:60px;}}
+  .leg.wc.dragon{height:1330px;}
+  @media (max-width:400px){.leg.wc.dragon{height:1410px;}}
+  @media (min-width:760px){.leg.wc.dragon{height:1090px;}}
+  .leg-inner{max-width:820px; margin:0 auto; position:relative; width:100%; flex:0 0 auto;}
+  .leg .leg-icon{position:absolute; top:-6px; right:0; z-index:3; width:92px; height:92px; object-fit:contain;}
+  .leg.wc{overflow:hidden; isolation:isolate; color:#33261a;}
+  .leg-art{flex:1 1 auto; min-height:250px; margin-top:16px; margin-left:-24px; margin-right:-24px;
+    background-image:var(--wc); background-size:cover; background-repeat:no-repeat; background-position:center bottom; position:relative;}
+  .leg-art::before{content:""; position:absolute; inset:0; pointer-events:none;
+    background:linear-gradient(to bottom, rgba(250,245,234,1) 0%, rgba(250,245,234,.55) 12%, rgba(250,245,234,0) 30%),
+    linear-gradient(to top, rgba(250,245,234,.92) 0%, rgba(250,245,234,0) 13%),
+    linear-gradient(to right, rgba(250,245,234,.85) 0%, rgba(250,245,234,0) 6%, rgba(250,245,234,0) 94%, rgba(250,245,234,.85) 100%);}
+  .leg.wc.stage .leg-art{background-position:center 40%;}
+  .leg.wc.stage .leg-art::before{background:linear-gradient(to bottom, rgba(250,245,234,1) 0%, rgba(250,245,234,.92) 14%, rgba(250,245,234,.58) 28%, rgba(250,245,234,.24) 42%, rgba(250,245,234,0) 56%), linear-gradient(to top, rgba(250,245,234,.92) 0%, rgba(250,245,234,0) 12%), linear-gradient(to right, rgba(250,245,234,.85) 0%, rgba(250,245,234,0) 6%, rgba(250,245,234,0) 94%, rgba(250,245,234,.85) 100%);}
+  .leg.wc.dragon .leg-art{margin-top:-140px; background-size:95% auto; background-position:center bottom;}
+  .leg.wc.dragon .leg-art::before{background:linear-gradient(to bottom, rgba(250,245,234,1) 0%, rgba(250,245,234,.95) 20%, rgba(250,245,234,.68) 40%, rgba(250,245,234,.3) 56%, rgba(250,245,234,0) 70%), linear-gradient(to top, rgba(250,245,234,.92) 0%, rgba(250,245,234,0) 12%), linear-gradient(to right, rgba(250,245,234,.85) 0%, rgba(250,245,234,0) 6%, rgba(250,245,234,0) 94%, rgba(250,245,234,.85) 100%);}
+  @media (max-width:759px){
+    .leg.wc.dragon .leg-art{background-image:url('assets/img-03dc93b15e1c.jpg'); background-size:auto 95%; background-position:55% bottom; margin-top:-440px;}
+    .leg.wc.dragon .leg-art::before{background:linear-gradient(to bottom, rgba(250,245,234,1) 0%, rgba(250,245,234,.94) 15%, rgba(250,245,234,.6) 30%, rgba(250,245,234,.22) 44%, rgba(250,245,234,0) 58%), linear-gradient(to top, rgba(250,245,234,.92) 0%, rgba(250,245,234,0) 13%), linear-gradient(to right, rgba(250,245,234,.85) 0%, rgba(250,245,234,0) 6%, rgba(250,245,234,0) 94%, rgba(250,245,234,.85) 100%);}
+  }
+  .leg.pull-up-lg .leg-art::before{background:linear-gradient(to bottom, rgba(250,245,234,1) 0%, rgba(250,245,234,.96) 20%, rgba(250,245,234,.74) 40%, rgba(250,245,234,.36) 56%, rgba(250,245,234,0) 70%), linear-gradient(to top, rgba(250,245,234,.92) 0%, rgba(250,245,234,0) 10%), linear-gradient(to right, rgba(250,245,234,.85) 0%, rgba(250,245,234,0) 6%, rgba(250,245,234,0) 94%, rgba(250,245,234,.85) 100%);}
+  .leg.pull-up-sm .leg-art::before{background:linear-gradient(to bottom, rgba(250,245,234,1) 0%, rgba(250,245,234,.94) 18%, rgba(250,245,234,.64) 38%, rgba(250,245,234,.24) 54%, rgba(250,245,234,0) 66%), linear-gradient(to top, rgba(250,245,234,.92) 0%, rgba(250,245,234,0) 11%), linear-gradient(to right, rgba(250,245,234,.85) 0%, rgba(250,245,234,0) 6%, rgba(250,245,234,0) 94%, rgba(250,245,234,.85) 100%);}
+  .leg.pull-up .leg-inner,.leg.pull-up-lg .leg-inner,.leg.pull-up-sm .leg-inner{position:relative; z-index:6;}
+  .leg.pull-up .leg-art{margin-top:-56px;}
+  .leg.pull-up-lg .leg-art{margin-top:-64px;}
+  .leg.pull-up-sm .leg-art{margin-top:-78px;}
+  @media (max-width:759px){
+    .leg.pull-up-lg .leg-art{margin-top:-380px;}
+    .leg.pull-up .leg-art{margin-top:-150px;}
+    .leg.pull-up-sm .leg-art{margin-top:-238px;}
+  }
+  .leg.wc h3{color:#33261a;}
+  .leg.wc .leg-date{color:#8e1f1f;}
+  .leg.wc p{color:#3a2c1e;}
+  .leg.wc ul{color:#5d4936;}
+  .leg.wc .num{color:#b28c3e;}
+  .leg.wc .tag{border-color:#b28c3e; color:#8a6a24;}
+  .leg .num{font-family:"Cormorant Garamond",serif; font-size:2.4rem; font-weight:700; color:var(--gold-soft); line-height:1;}
+  .leg h3{font-size:1.55rem; margin:2px 0 2px; font-weight:700; line-height:1.35; padding-right:102px;}
+  .leg .leg-date{color:var(--red); font-weight:600; font-size:1rem; margin:0 0 10px; padding-right:102px;}
+  .leg p{margin:0 0 12px; color:var(--ink);}
+  .leg ul{margin:0 0 8px; padding-left:20px; color:var(--ink-soft);}
+  .leg ul li{margin:3px 0;}
+  .tag{display:inline-block; border:1px solid var(--gold-soft); color:var(--gold); font-size:.8rem; font-weight:700; letter-spacing:.12em; padding:3px 10px; margin:0 6px 8px 0;}
+
+  /* ---------- 兴趣登记表（中文版独立表单） ---------- */
+  .form-panel{background:var(--bg); border:1px solid var(--line); border-top:2px solid var(--gold-soft); border-radius:20px; max-width:760px; margin:0 auto; padding:30px 22px 26px;}
+  .form-panel fieldset{border:none; margin:0 0 22px; padding:0; min-width:0;}
+  .form-panel legend{font-weight:700; font-size:1.25rem; color:var(--ink); padding:0; margin-bottom:4px; line-height:1.4;}
+  .f-desc{color:var(--ink-soft); font-size:.95rem; margin:0 0 10px;}
+  .f-grid{display:grid; gap:14px;}
+  .f-field label.lab{display:block; font-size:.93rem; color:var(--ink-soft); margin-bottom:4px;}
+  .f-field input[type="text"],.f-field input[type="email"],.f-field input[type="tel"],.f-field textarea{
+    width:100%; font-family:"Noto Sans SC","Noto Serif SC",sans-serif; font-size:1rem; color:var(--ink);
+    background:var(--bg); border:1px solid var(--line); padding:11px 14px; min-height:48px; border-radius:14px;}
+  .f-field textarea{min-height:96px; resize:vertical;}
+  .f-field input:focus,.f-field textarea:focus{outline:2px solid var(--gold-soft); outline-offset:1px;}
+  .opts{display:grid; gap:8px; margin-top:6px;}
+  .opt{display:flex; align-items:flex-start; gap:10px; cursor:pointer; border:1px solid var(--line); background:var(--bg); border-radius:14px; padding:12px 14px; min-height:48px; font-size:1rem; line-height:1.55;}
+  .opt input{accent-color:var(--red); width:20px; height:20px; flex:0 0 auto; margin:4px 0 0;}
+  .opt:has(input:checked){border-color:var(--red);}
+  .opts.inline{grid-template-columns:1fr 1fr;}
+  .kids-note{background:var(--bg-soft); border:1px solid var(--line); border-radius:14px; padding:14px 16px; font-size:.96rem; color:var(--ink-soft); margin:0 0 22px;}
+  .kids-note strong{color:var(--red);}
+  .btn{display:inline-flex; align-items:center; justify-content:center; gap:10px; background:var(--red); color:#fdf3df; text-decoration:none; cursor:pointer;
+    font-family:"Noto Serif SC",serif; font-weight:700; font-size:1.15rem; letter-spacing:.06em; padding:14px 28px; min-height:54px; border:1px solid var(--red-deep); border-radius:999px; box-shadow:0 8px 20px rgba(111,20,20,.3); width:100%;}
+  .btn:active{transform:translateY(1px);}
+  .btn.secondary{background:transparent; color:var(--red); border:1px solid var(--red); box-shadow:none;}
+  .form-thanks{text-align:center; padding:16px 6px 6px;}
+  .form-thanks .big{font-size:1.7rem; font-weight:700; margin:8px 0;}
+  .form-thanks .dh{color:var(--red); font-size:1.6rem;}
+  .reply-box{text-align:left; white-space:pre-wrap; word-break:break-word; background:var(--bg-soft); border:1px solid var(--line); border-radius:14px; padding:16px; font-family:"Noto Sans SC",sans-serif; font-size:.93rem; line-height:1.7; color:var(--ink); margin:18px 0;}
+  .thanks-actions{display:grid; gap:10px; margin-top:14px;}
+  .form-error{color:var(--red); text-align:center; margin-top:12px;}
+
+  /* ---------- 结尾 ---------- */
+  .closing{text-align:center; padding:64px 0 20px;}
+  .closing .big{font-size:1.75rem; font-weight:700; max-width:560px; margin:0 auto 10px; line-height:1.5;}
+  .closing .names{color:var(--red); font-size:1.1rem; letter-spacing:.06em;}
+  footer{text-align:center; color:var(--ink-soft); font-size:.92rem; padding:26px 18px 44px;}
+  footer .dh{color:var(--red); letter-spacing:.5em; text-indent:.5em; display:block; margin-bottom:8px; font-size:1.05rem;}
+
+  @media (min-width:760px){
+    .hero-overlay h1{font-size:2.7rem;}
+    h2.title{font-size:2.4rem;}
+    .f-grid.two{grid-template-columns:1fr 1fr;}
+    section{padding-top:64px;}
+    .thanks-actions{grid-template-columns:1fr 1fr;}
+  }
+  /* 桌面端与手机端保持一致的暖米色浅色效果（仅桌面） */
+  @media (min-width:769px){
+    :root{--bg:#faf5ea; --bg-soft:#faf5ea; --ink:#33261a; --ink-soft:#6b5744; --red:#8e1f1f; --red-deep:#6f1414; --gold:#a8842f; --gold-soft:#c9a86a; --line:#dcc9a3; color-scheme:light;}
+    .cd-num{color:var(--red-deep);}
+    .journey{background-position:center 62%;}
+    .journey::before{background:linear-gradient(rgba(250,245,234,.90), rgba(250,245,234,.78));}
+    .tl-date{flex:0 0 150px;}
+    .photo-band.text-top img{object-position:center 62%;}
+    .photo-band:not(.tall):not(.text-top) img{object-position:center 20%;}
+    .legs .leg:first-child .leg-art{background-size:135% auto; background-position:18% 60%;}
+  }
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    .cover,.letter,.flap-wrap,.seal,.flap-under-shadow,.flap-cast-shadow,.flap-front{transition:none;}
+    .seal-wax{animation:none;}
+  }
+</style>
+</head>
+<body>
+
+<!-- 信封封面：点击火漆印章，信封翻盖打开 -->
+<div class="cover" id="cover" role="dialog" aria-label="预留日期信封">
+  <div class="env-scene" id="coverInner">
+    <div class="env-edge" aria-hidden="true"></div>
+    <div class="env-back" aria-hidden="true"></div>
+    <div class="letter" aria-hidden="true">
+      <p class="l-save">敬请预留日期</p>
+      <p class="l-names">Christopher <span class="amp">与</span> Haiying</p>
+      <p class="l-date">2027年12月6日，星期一<br />泰国，清迈</p>
+      <div class="l-dh dh">&#22221;</div>
+    </div>
+    <div class="env-pocket paper" aria-hidden="true"></div>
+    <div class="env-pocket-shade" aria-hidden="true"></div>
+    <div class="env-side env-side-left paper" aria-hidden="true"></div>
+    <div class="env-side env-side-right paper" aria-hidden="true"></div>
+    <div class="env-folds" aria-hidden="true">
+      <svg viewBox="0 0 300 200" preserveAspectRatio="none" fill="none">
+        <path d="M1 1 L150 124 L299 1 M1 199 L150 124 L299 199" stroke="rgba(255,252,240,.55)" stroke-width="2.6" vector-effect="non-scaling-stroke" transform="translate(1.2,1.6)"/>
+        <path d="M1 1 L150 124 L299 1 M1 199 L150 124 L299 199" stroke="rgba(96,68,34,.42)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+      </svg>
+    </div>
+    <div class="flap-cast-shadow" aria-hidden="true"></div>
+    <div class="flap-under-shadow" aria-hidden="true"></div>
+    <div class="flap-wrap" aria-hidden="true">
+      <div class="flap-face flap-back"></div>
+      <div class="flap-face flap-front">
+        <div class="flap-names" aria-hidden="true">
+          <p class="fn-names">Christopher Ubiadas<br /><span class="amp">与</span> Haiying Cheng</p>
+          <p class="fn-when">2027年12月6日，星期一 · 泰国清迈</p>
+        </div>
+      </div>
+      <div class="seal-half seal-half-top"><img src="assets/img-ceb7c2d345a9.png" alt="" /></div>
+    </div>
+    <div class="env-names" aria-hidden="true">
+      <h1>Christopher Ubiadas <span class="amp">与</span> Haiying Cheng</h1>
+      <p class="n-when">2027年12月6日，星期一 · 泰国清迈</p>
+    </div>
+    <button class="seal" id="sealBtn" aria-label="点击火漆印章，打开信封">
+      <span class="seal-wax"><img src="assets/img-ceb7c2d345a9.png" alt="" /></span>
+    </button>
+    <p class="seal-hint">点击火漆印章，打开您的邀请函</p>
+  </div>
+</div>
+
+<main id="mainContent">
+
+  <!-- 主视觉 -->
+  <section class="hero">
+    <figure>
+      <img src="assets/img-4dd55f4ad687.jpg" alt="Christopher 与 Haiying 并肩坐在长椅上，躲在一本打开的书后面，背景是一栋历史悠久的砖砌建筑" />
+      <div class="hero-veil"></div>
+      <div class="hero-overlay">
+        <p class="save">敬请预留日期</p>
+        <h1>Christopher Ubiadas <span class="amp">与</span> Haiying Cheng</h1>
+        <p class="date">2027年12月6日，星期一</p>
+        <p class="place">泰国，清迈</p>
+      </div>
+    </figure>
+    <div class="wrap">
+      <div class="note">
+        <p style="margin:0;"><strong>这是一份“预留日期”通知，不是正式邀请函。</strong>请告诉我们您想参加旅程中的哪些部分。您可以全部参加、参加其中一部分，或者只参加婚礼。本页下方有一份简短的兴趣登记表，我们非常期待收到您的回复。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 倒计时 -->
+  <section>
+    <div class="wrap">
+      <p class="kicker">倒计时</p>
+      <h2 class="title">距离我们说“我愿意”</h2>
+      <div class="rule"><span class="dh">&#22221;</span></div>
+      <div class="countdown" role="timer" aria-label="距离 2027 年 12 月 6 日的倒计时">
+        <div class="cd-cell"><div class="cd-num" id="cdDays">--</div><div class="cd-lab">天</div></div>
+        <div class="cd-cell"><div class="cd-num" id="cdHours">--</div><div class="cd-lab">小时</div></div>
+        <div class="cd-cell"><div class="cd-num" id="cdMins">--</div><div class="cd-lab">分钟</div></div>
+        <div class="cd-cell"><div class="cd-num" id="cdSecs">--</div><div class="cd-lab">秒</div></div>
+      </div>
+      <p class="lead" style="margin-top:20px;">婚礼仪式与招待会将于 2027 年 12 月 6 日星期一在泰国清迈举行。</p>
+    </div>
+  </section>
+
+  <!-- 我们的爱情故事 -->
+  <section>
+    <div class="wrap">
+      <p class="kicker">我们如何走到今天</p>
+      <h2 class="title">我们的爱情故事</h2>
+      <div class="rule"><span class="dh">&#22221;</span></div>
+      <div class="story-text">
+        <p>我们第一次相遇是在一场锐舞派对上，这大概就能说明我们是怎样的两个人。音乐、灯光，以及那个世界的能量，一直是我们感情中非常重要的一部分，从相遇的第一晚起就是如此。</p>
+      </div>
+      <figure class="photo-band bleed tall">
+        <img src="assets/img-eb76d4d6f856.jpg" alt="求婚时刻：其中一人在欧洲庭院里单膝跪地，手持打开的戒指盒，另一人拿着书开心地笑着" loading="lazy" />
+        <div class="pb-veil"></div>
+        <figcaption class="pb-text">
+          <p class="big">单膝跪地的那一刻</p>
+          <p class="cap">手里拿着戒指盒，在布拉格的一个庭院里。</p>
+        </figcaption>
+      </figure>
+      <div class="story-text">
+        <p>从舞池到一次次长途旅行，我们的故事是在一场场冒险中慢慢写成的。旅行是我们最开心的时光，并肩探索一座座新城市，收集像这些照片里一样的瞬间。</p>
+        <p>所以到了要结婚的时候，只用一天、只在一个地方庆祝，感觉远远不够。于是，我们邀请我们最爱的人们和我们一起踏上一段旅程，从中国到泰国，最后在清迈举行我们的婚礼，再用一个舞池为这一切画上句号。</p>
+      </div>
+      <figure class="photo-band bleed text-top">
+        <img src="assets/img-8d1117acb45b.jpg" alt="池塘边两人的手部特写：一枚金戒指正戴到手指上，戒指盒放在旁边的石沿上" loading="lazy" />
+        <div class="pb-veil"></div>
+        <figcaption class="pb-text">
+          <p class="big">一段旅程，五场庆祝</p>
+          <p class="cap">全部参加、参加其中一部分，或者只参加婚礼当天，都可以。每一种选择都会让我们很开心。</p>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 行程一览 -->
+  <div class="journey">
+    <div class="wrap">
+      <p class="kicker">整体安排</p>
+      <h2 class="title">行程一览</h2>
+      <div class="rule"><span class="dh">&#22221;</span></div>
+      <ul class="timeline">
+        <li><span class="tl-date">11月16日至18日*</span><span class="tl-what">从洛杉矶飞往中国<small>2027年11月16日星期二至11月18日星期四</small></span></li>
+        <li><span class="tl-date">11月26日 / 28日 / 12月1日*</span><span class="tl-what">从中国飞往泰国<small>2027年11月26日星期五、11月28日星期日，或12月1日星期三</small></span></li>
+        <li><span class="tl-date">12月3日星期五前</span><span class="tl-what">抵达清迈<small>提前安顿下来，迎接婚礼周</small></span></li>
+        <li><span class="tl-date">12月1日至4日</span><span class="tl-what">大象保护区<small>在此期间安排一天。具体日期待确认，取决于行程安排和预订情况</small></span></li>
+        <li><span class="tl-date">12月6日星期一</span><span class="tl-what">婚礼<small>泰国，清迈</small></span></li>
+        <li><span class="tl-date">12月10日至12日</span><span class="tl-what">Tomorrowland 泰国站<small>芭提雅 Wisdom Valley，我们的锐舞庆典</small></span></li>
+        <li><span class="tl-date">12月14日星期二*</span><span class="tl-what">启程返回洛杉矶<small>2027年12月14日星期二</small></span></li>
+      </ul>
+      <div class="footnotes">
+        <p>* 具体出行日期将根据最优惠的价格来选择。</p>
+        <p>日期可能会根据预订和行程安排略有调整。</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 五段旅程 -->
+  <section style="padding-bottom:0;">
+    <div class="wrap">
+      <p class="kicker">逐段介绍</p>
+      <h2 class="title">旅程的五个部分</h2>
+      <div class="rule"><span class="dh">&#22221;</span></div>
+    </div>
+    <div class="legs">
+
+        <article class="leg wc pull-up-lg" style="--wc:url('assets/img-ddfb7910db47.jpg');">
+          <div class="leg-inner">
+          <img class="leg-icon" src="assets/img-e939f3d60d83.png" alt="" aria-hidden="true" loading="lazy" />
+          <div class="num">1</div>
+          <h3>中国之旅</h3>
+          <p class="leg-date">2027年11月中下旬</p>
+          <p>我们从中国开始，一起走过三个地方，每一个都展现这个国家不同的一面。您可以走完全程，也可以在途中与我们会合。</p>
+          <ul>
+            <li>上海，我们的第一站</li>
+            <li>云南，欣赏山川与古镇</li>
+            <li>成都，前往泰国前的最后一站</li>
+          </ul>
+          <span class="tag">上海</span><span class="tag">云南</span><span class="tag">成都</span>
+          </div>
+          <div class="leg-art" aria-hidden="true"></div>
+        </article>
+
+        <article class="leg wc pull-up-lg" style="--wc:url('assets/img-e63739729738.jpg');">
+          <div class="leg-inner">
+          <img class="leg-icon" src="assets/img-e36de33f5ba6.png" alt="" aria-hidden="true" loading="lazy" />
+          <div class="num">2</div>
+          <h3>泰国之旅</h3>
+          <p class="leg-date">请在 2027 年 12 月 3 日星期五之前抵达清迈</p>
+          <p>从中国出发，我们前往泰国。婚礼周我们会一起在清迈度过，婚礼之后再前往芭提雅参加 Tomorrowland。</p>
+          <ul>
+            <li>请在 2027 年 12 月 3 日星期五之前抵达清迈</li>
+            <li>在清迈度过婚礼周</li>
+            <li>随后前往芭提雅参加 Tomorrowland 泰国站</li>
+          </ul>
+          <span class="tag">清迈</span><span class="tag">芭提雅</span>
+          </div>
+          <div class="leg-art" aria-hidden="true"></div>
+        </article>
+
+        <article class="leg wc lower pull-up-sm" style="--wc:url('assets/img-87373483460c.jpg');">
+          <div class="leg-inner">
+          <img class="leg-icon" src="assets/img-32175b1c5c6c.png" alt="" aria-hidden="true" loading="lazy" />
+          <div class="num">3</div>
+          <h3>大象保护区</h3>
+          <p class="leg-date">2027年12月1日至4日之间，具体日期待确认</p>
+          <p>在清迈附近与大象亲密相处的一天，以人道、亲身参与的方式进行：为它们准备食物、与它们并肩散步、在水中陪伴它们，但绝不强迫它们做任何事。</p>
+          <ul>
+            <li>具体日期取决于行程安排和预订情况</li>
+            <li>保护区待定，是我们喜欢的三个之一：Pon Elephant Thailand、Hug Elephant Sanctuary 或 Maerim Elephant Sanctuary</li>
+            <li>尽可能多的亲身互动时间，以人道方式进行</li>
+            <li>不骑大象</li>
+          </ul>
+          <span class="tag">清迈</span><span class="tag">日期待确认</span>
+          </div>
+          <div class="leg-art" aria-hidden="true"></div>
+        </article>
+
+        <article class="leg wc lower dragon pull-up" style="--wc:url('assets/img-03dc93b15e1c.jpg');">
+          <div class="leg-inner">
+          <img class="leg-icon" src="assets/img-de19cb6c137e.png" alt="" aria-hidden="true" loading="lazy" />
+          <div class="num">4</div>
+          <h3>泰国婚礼</h3>
+          <p class="leg-date">2027年12月6日，星期一</p>
+          <p>重头戏。一场在清迈举行的傍晚婚礼：西式誓言仪式之后，是在树下享用晚餐、饮品和跳舞的夜晚。场地仍在决定中，一旦确定，我们会第一时间与您分享。</p>
+          <p>婚礼仅限 20 岁及以上参加，因为泰国的法定饮酒年龄是 20 岁。孩子们欢迎参加旅行以及婚礼前后的其他活动。</p>
+          <span class="tag">清迈</span><span class="tag">仅限20岁及以上</span>
+          </div>
+          <div class="leg-art" aria-hidden="true"></div>
+        </article>
+
+        <article class="leg wc lower stage pull-up" style="--wc:url('assets/img-5d909ba7f77f.jpg');">
+          <div class="leg-inner">
+          <img class="leg-icon" src="assets/img-e45c72c102c6.png" alt="" aria-hidden="true" loading="lazy" />
+          <div class="num">5</div>
+          <h3>Tomorrowland 泰国站：我们的锐舞庆典</h3>
+          <p class="leg-date">2027年12月10日星期五至12月12日星期日（暂定）</p>
+          <p>我们第一次相遇就是在一场锐舞派对上，所以用舞池来结束这次庆祝再合适不过了。欢迎来到芭提雅 Wisdom Valley 的 Tomorrowland 泰国站，与我们一起庆祝这场锐舞庆典（RAVEception）。</p>
+          <ul>
+            <li>地点：芭提雅 Wisdom Valley</li>
+            <li>日期为暂定。Tomorrowland 尚未确认 2027 年的日期。</li>
+            <li>这一部分您可以邀请任何您想邀请的人，人越多越热闹。</li>
+          </ul>
+          <span class="tag">Wisdom Valley</span><span class="tag">芭提雅</span><span class="tag">日期暂定</span>
+          </div>
+          <div class="leg-art" aria-hidden="true"></div>
+        </article>
+
+    </div>
+  </section>
+
+  <!-- 表单前的照片 -->
+  <figure class="photo-band bleed" style="margin-bottom:0;">
+    <img src="assets/img-cf2d897f0569.jpg" alt="Christopher 与 Haiying 在拍摄时一起开怀大笑" loading="lazy" />
+    <div class="pb-veil"></div>
+    <figcaption class="pb-text">
+      <p class="big">告诉我们您想参加哪些部分</p>
+      <p class="cap">全部、其中一部分，或者只参加婚礼都可以。就在本页填写一份简短的表格。</p>
+    </figcaption>
+  </figure>
+
+  <!-- 兴趣登记表：中文版独立表单 -->
+  <section id="interest-form" style="padding-top:36px;">
+    <div class="wrap">
+      <p class="kicker">告诉我们您的意愿</p>
+      <h2 class="title">兴趣登记表</h2>
+      <div class="rule"><span class="dh">&#22221;</span></div>
+      <div class="note" style="margin-top:0; margin-bottom:26px;">
+        <p style="margin:0;"><strong>如果您来不了，也完全没关系。</strong>我们依然爱您，也知道您一定希望能来。请尽量准确地填写您的答案，这对我们规划这次旅程真的非常有帮助。</p>
+      </div>
+      <div class="form-panel">
+        <form id="interestFormZh" novalidate method="post" action="https://script.google.com/macros/s/AKfycbwWRlNe1vAya_9D_viP0YBIzmJ-cwXNc-rj0KKX3FFR05anfyhvgVbx7Cxwc_57dvLU/exec" target="gformFrame">
+          <input type="hidden" name="lang" value="zh" />
+          <div class="f-grid two" style="margin-bottom:22px;">
+            <div class="f-field">
+              <label class="lab" for="fFirst">您的名 *</label>
+              <input type="text" id="fFirst" name="firstName" autocomplete="given-name" required />
+            </div>
+            <div class="f-field">
+              <label class="lab" for="fLast">您的姓 *</label>
+              <input type="text" id="fLast" name="lastName" autocomplete="family-name" required />
+            </div>
+            <div class="f-field">
+              <label class="lab" for="fEmail">电子邮箱 *</label>
+              <input type="email" id="fEmail" name="email" autocomplete="email" required />
+            </div>
+            <div class="f-field">
+              <label class="lab" for="fPhone">电话 / WhatsApp *</label>
+              <input type="tel" id="fPhone" name="phone" autocomplete="tel" required />
+            </div>
+          </div>
+
+          <fieldset>
+            <legend>您会带一位同行者吗？*</legend>
+            <div class="opts inline">
+              <label class="opt"><input type="radio" name="plusOne" value="是" required /><span>是</span></label>
+              <label class="opt"><input type="radio" name="plusOne" value="否" /><span>否</span></label>
+            </div>
+          </fieldset>
+          <div class="f-grid two" style="margin-bottom:22px;">
+            <div class="f-field">
+              <label class="lab" for="fPlusFirst">同行者的名（如果选择“是”）</label>
+              <input type="text" id="fPlusFirst" name="plusOneFirst" />
+            </div>
+            <div class="f-field">
+              <label class="lab" for="fPlusLast">同行者的姓（如果选择“是”）</label>
+              <input type="text" id="fPlusLast" name="plusOneLast" />
+            </div>
+          </div>
+
+          <fieldset>
+            <legend>您有想带到泰国的孩子吗（不限年龄）？*</legend>
+            <div class="opts inline">
+              <label class="opt"><input type="radio" name="kids" value="是" required /><span>是</span></label>
+              <label class="opt"><input type="radio" name="kids" value="否" /><span>否</span></label>
+            </div>
+          </fieldset>
+          <div class="f-field" style="margin-bottom:14px;">
+            <label class="lab" for="fKidsNum">如果有，有几个孩子？</label>
+            <input type="text" id="fKidsNum" name="kidsNum" inputmode="numeric" />
+          </div>
+          <p class="kids-note"><strong>关于婚礼当天的说明：</strong>婚礼本身不邀请孩子参加，19 岁及以下不在邀请之列，因为泰国的法定饮酒年龄是 20 岁。孩子们欢迎参加旅行以及婚礼前后的其他活动。</p>
+
+          <fieldset>
+            <legend>中国之旅</legend>
+            <p class="f-desc">上海、云南、成都。2027年11月中下旬。</p>
+            <div class="opts">
+              <label class="opt"><input type="radio" name="china" value="我们一定不会错过！" required /><span>我们一定不会错过！</span></label>
+              <label class="opt"><input type="radio" name="china" value="想去，但需要确认资金和年假，请随时告诉我们" /><span>想去，但需要确认资金和年假，请随时告诉我们</span></label>
+              <label class="opt"><input type="radio" name="china" value="这次不行" /><span>这次不行</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>泰国之旅</legend>
+            <p class="f-desc">请在 2027 年 12 月 3 日星期五之前抵达清迈。在清迈度过婚礼周，婚礼后再前往芭提雅。</p>
+            <div class="opts">
+              <label class="opt"><input type="radio" name="thailandTravel" value="我们一定不会错过！" required /><span>我们一定不会错过！</span></label>
+              <label class="opt"><input type="radio" name="thailandTravel" value="想去，但需要确认资金和年假，请随时告诉我们" /><span>想去，但需要确认资金和年假，请随时告诉我们</span></label>
+              <label class="opt"><input type="radio" name="thailandTravel" value="这次不行" /><span>这次不行</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>大象保护区</legend>
+            <p class="f-desc">2027年12月1日至4日之间。具体日期待确认，取决于行程安排和预订情况。保护区待定：Pon Elephant Thailand、Hug Elephant Sanctuary 或 Maerim Elephant Sanctuary。</p>
+            <div class="opts">
+              <label class="opt"><input type="radio" name="elephant" value="我们一定不会错过！" required /><span>我们一定不会错过！</span></label>
+              <label class="opt"><input type="radio" name="elephant" value="想去，但需要确认资金和年假，请随时告诉我们" /><span>想去，但需要确认资金和年假，请随时告诉我们</span></label>
+              <label class="opt"><input type="radio" name="elephant" value="这次不行" /><span>这次不行</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>泰国婚礼</legend>
+            <p class="f-desc">2027年12月6日星期一，清迈。仅限 20 岁及以上参加。</p>
+            <div class="opts">
+              <label class="opt"><input type="radio" name="wedding" value="我们一定不会错过！" required /><span>我们一定不会错过！</span></label>
+              <label class="opt"><input type="radio" name="wedding" value="想去，但需要确认资金和年假，请随时告诉我们" /><span>想去，但需要确认资金和年假，请随时告诉我们</span></label>
+              <label class="opt"><input type="radio" name="wedding" value="这次不行" /><span>这次不行</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Tomorrowland 泰国站，我们的锐舞庆典</legend>
+            <p class="f-desc">2027年12月10日星期五至12月12日星期日（暂定），芭提雅 Wisdom Valley。这一部分您可以邀请任何人，人越多越热闹。</p>
+            <div class="opts">
+              <label class="opt"><input type="radio" name="tomorrowland" value="我们一定不会错过！" required /><span>我们一定不会错过！</span></label>
+              <label class="opt"><input type="radio" name="tomorrowland" value="想去，但需要确认资金和年假，请随时告诉我们" /><span>想去，但需要确认资金和年假，请随时告诉我们</span></label>
+              <label class="opt"><input type="radio" name="tomorrowland" value="这次不行" /><span>这次不行</span></label>
+            </div>
+          </fieldset>
+
+          <div class="f-field" style="margin-bottom:24px;">
+            <label class="lab" for="fNotes">您还有什么想让我们知道的吗？</label>
+            <textarea id="fNotes" name="notes"></textarea>
+          </div>
+
+          <button class="btn" type="submit" id="submitBtn">发送您的回复</button>
+          <p class="form-error" id="formError" hidden>请检查标有 * 的必填项是否都已填写。</p>
+        </form>
+
+        <iframe name="gformFrame" id="gformFrame" title="Google 表格提交" style="display:none;" aria-hidden="true" tabindex="-1"></iframe>
+        <div class="form-thanks" id="formThanks" hidden>
+          <div class="dh">&#22221;</div>
+          <p class="big">谢谢您，我们已经收到您的回复。</p>
+          <p style="margin:0; color:var(--ink-soft);">我们迫不及待想和您一起庆祝，并会随着计划推进与您分享更多细节。</p>
+          <p style="margin:10px 0 0; color:var(--ink-soft);">您将收到一封确认电子邮件。</p>
+          <p style="margin:10px 0 0; color:var(--ink-soft);">Christopher 与 Haiying</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 结尾 -->
+  <div class="wrap">
+    <div class="closing">
+      <div class="rule"><span class="dh">&#22221;</span></div>
+      <p class="big">谢谢您成为我们故事的一部分。我们迫不及待想在中国和泰国与您一起庆祝。</p>
+      <p class="names">Christopher 与 Haiying</p>
+    </div>
+  </div>
+
+  <footer>
+    <span class="dh">&#22221;</span>
+    2027年12月6日，星期一 · 泰国，清迈
+  </footer>
+
+</main>
+
+<script>
+  (function () {
+    var cover = document.getElementById('cover');
+    var scene = document.getElementById('coverInner');
+    var sealBtn = document.getElementById('sealBtn');
+    var opened = false;
+    document.body.style.overflow = 'hidden';
+
+    function finishOpen() {
+      cover.classList.add('opened');
+      document.body.style.overflow = '';
+    }
+    function openEnvelope() {
+      if (opened) return;
+      opened = true;
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (reduce) { finishOpen(); return; }
+      scene.classList.add('opening');
+      scene.classList.add('cracking');
+      sealBtn.disabled = true;
+      setTimeout(function () { scene.classList.add('flap-open'); }, 600);
+      setTimeout(function () { scene.classList.add('flap-behind'); }, 1420);
+      setTimeout(function () { scene.classList.add('letter-out'); }, 1780);
+      setTimeout(function () { scene.classList.add('letter-free'); }, 2620);
+      setTimeout(finishOpen, 3480);
+    }
+    sealBtn.addEventListener('click', openEnvelope);
+
+    /* 倒计时：2027 年 12 月 6 日 17:00（清迈时间） */
+    var target = new Date('2027-12-06T17:00:00+07:00').getTime();
+    var d = document.getElementById('cdDays'), h = document.getElementById('cdHours'),
+        m = document.getElementById('cdMins'), s = document.getElementById('cdSecs');
+    function pad(n) { return (n < 10 ? '0' : '') + n; }
+    function tick() {
+      var diff = target - Date.now();
+      if (diff <= 0) {
+        d.textContent = '0'; h.textContent = '00'; m.textContent = '00'; s.textContent = '00';
+        return;
+      }
+      var days = Math.floor(diff / 86400000);
+      var hours = Math.floor(diff % 86400000 / 3600000);
+      var mins = Math.floor(diff % 3600000 / 60000);
+      var secs = Math.floor(diff % 60000 / 1000);
+      d.textContent = days; h.textContent = pad(hours); m.textContent = pad(mins); s.textContent = pad(secs);
+    }
+    tick();
+    setInterval(tick, 1000);
+
+    /* 中文版兴趣登记表：与英文版相同，通过隐藏 iframe 进行普通的表单 POST，
+       提交到 Apps Script 中继（不使用 fetch，不涉及 CORS）。中继读取
+       lang=zh，在独立的中文版 Google 表单中创建真实回复，并向宾客
+       发送中文确认电子邮件。表单字段使用与英文版相同的简单字段名
+       （firstName、lastName、email、phone、plusOne、plusOneFirst、
+       plusOneLast、kids、kidsNum、china、thailandTravel、elephant、
+       wedding、tomorrowland、notes）。提交后，页面保持不变，
+       待 iframe 加载完成后显示感谢面板。 */
+    var form = document.getElementById('interestFormZh');
+    var thanks = document.getElementById('formThanks');
+    var submitBtn = document.getElementById('submitBtn');
+    var formError = document.getElementById('formError');
+    var gframe = document.getElementById('gformFrame');
+    var formSubmitted = false;
+    form.addEventListener('submit', function (e) {
+      if (!form.checkValidity()) {
+        e.preventDefault();
+        formError.hidden = false;
+        form.reportValidity();
+        return;
+      }
+      formSubmitted = true;
+      formError.hidden = true;
+      submitBtn.textContent = '发送中...';
+      /* 有效提交时不调用 preventDefault：浏览器会将表单本身作为
+         真实的 POST 发送到表单 target 所指定的隐藏 iframe 中。 */
+    });
+    gframe.addEventListener('load', function () {
+      if (!formSubmitted) return;
+      formSubmitted = false;
+      form.hidden = true;
+      thanks.hidden = false;
+      thanks.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    });
+  })();
+</script>
+</body>
+</html>
