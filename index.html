@@ -246,6 +246,36 @@
   .leg-links a:hover{color:var(--red);}
   .leg.wc .leg-links a:hover{color:#8e1f1f;}
 
+  /* ---------- Tomorrowland 门票信息面板 ---------- */
+  .leg.wc.stage{height:auto;}
+  .leg.wc.stage .leg-art{flex:0 0 500px;}
+  .tml-panel{background:#f6ecd7; border:1px solid #dcc9a3; border-radius:22px;
+    padding:28px 24px; margin-top:24px; text-align:left; color:#33261a;}
+  .tml-panel p{color:#33261a; font-size:.98rem; line-height:1.8;}
+  .tml-panel strong{color:#8e1f1f;}
+  .tml-panel .tml-eyebrow{letter-spacing:.22em; font-size:.78rem; line-height:1.6; font-weight:700; color:#8a6a24; margin:0 0 6px;}
+  .tml-title{font-size:1.5rem; font-weight:700; line-height:1.35; color:#8e1f1f; margin:0 0 12px; padding-right:0;}
+  .tml-lead{margin:0 0 22px;}
+  .tml-cols{display:grid; gap:20px;}
+  .tml-col h4{font-size:1.05rem; font-weight:700; line-height:1.4; color:#33261a; margin:0 0 6px;}
+  .tml-col p{margin:0;}
+  .tml-tip{margin:22px 0 0;}
+  .tml-divider{border:none; border-top:1px solid #dcc9a3; margin:28px 0;}
+  .tml-body{margin:0 0 16px;}
+  .tml-panel .tml-closing{color:#8e1f1f; font-weight:700; font-size:1.08rem; line-height:1.7; margin:0;}
+  .tml-actions{display:flex; flex-wrap:wrap; gap:12px; margin-top:24px;}
+  .tml-btn{display:inline-flex; align-items:center; justify-content:center; text-align:center;
+    flex:1 1 260px; min-height:50px; padding:12px 20px; border-radius:999px;
+    font-size:.98rem; font-weight:700; line-height:1.5; text-decoration:none;}
+  .tml-btn-solid{background:#8e1f1f; border:1px solid #6f1414; color:#fdf3df;}
+  .tml-btn-solid:hover{background:#6f1414;}
+  .tml-btn-outline{background:transparent; border:1px solid #a8842f; color:#33261a;}
+  .tml-btn-outline:hover{border-color:#8e1f1f; color:#8e1f1f;}
+  @media (min-width:700px){
+    .tml-panel{padding:34px 36px;}
+    .tml-cols{grid-template-columns:1fr 1fr; gap:28px;}
+  }
+
   /* ---------- 兴趣登记表（中文版独立表单） ---------- */
   .form-panel{background:var(--bg); border:1px solid var(--line); border-top:2px solid var(--gold-soft); border-radius:20px; max-width:760px; margin:0 auto; padding:30px 22px 26px;}
   .form-panel fieldset{border:none; margin:0 0 22px; padding:0; min-width:0;}
@@ -535,6 +565,32 @@
           <div class="leg-links">
             <a href="https://thailand.tomorrowland.com/en/welcome/" target="_blank" rel="noopener noreferrer">访问 Tomorrowland Thailand 官网</a>
             <a href="https://www.youtube.com/watch?v=k5yQBhDnrvM" target="_blank" rel="noopener noreferrer">先看 Tomorrowland 比利时站 2026 官方回顾影片，感受一下现场的魅力</a>
+          </div>
+          <div class="tml-panel">
+            <p class="tml-eyebrow">TOMORROWLAND 门票</p>
+            <h4 class="tml-title">先预注册</h4>
+            <p class="tml-lead">预注册于 2026 年 12 月 16 日星期三开启，泰国时间下午 4:00 / 太平洋时间凌晨 1:00，在您的 Tomorrowland 账户里完成。免费，不承担任何义务，而且这是进入 2027 年售票的唯一途径。</p>
+            <div class="tml-cols">
+              <div class="tml-col">
+                <h4>它有什么用</h4>
+                <p>每个居住国家最先预注册的 20 人，可以进入一个单独的专属售票通道，赶在大众售票之前。</p>
+              </div>
+              <div class="tml-col">
+                <h4>它不保证什么</h4>
+                <p>它不预留门票、酒店房间或接驳车座位，也不保证一定能买到票。它只是您排队买票的位置，不是票本身。</p>
+              </div>
+            </div>
+            <p class="tml-tip"><strong>小提示</strong>：请在 12 月 15 日晚上之前检查好您的 Tomorrowland 账户登录和个人信息，不要等到凌晨 1 点。</p>
+            <hr class="tml-divider" />
+            <p class="tml-eyebrow">售票时间预估，非官方消息</p>
+            <h4 class="tml-title">2027 年的票什么时候开售？</h4>
+            <p class="tml-body">2027 年的售票日期、票种和价格都还没有公布。参考 2026 年的时间，First 20 和酒店套餐是 2 月 28 日开售，全球售票是 3 月 7 日，都是泰国时间下午 4:00 / 太平洋时间凌晨 1:00。如果 Tomorrowland 沿用周六的节奏，First 20 和酒店套餐可能在 2027 年 2 月 27 日星期六左右，全球售票可能在 2027 年 3 月 6 日星期六左右，时间很可能还是泰国时间下午 4:00 / 太平洋时间凌晨 1:00。</p>
+            <p class="tml-body"><strong>有一点要注意</strong>：2027 年的预注册比 2026 年提前了大约三周。如果间隔时间不变，First 20 和酒店套餐最早可能 2 月 5 日就开售，全球售票最早可能 2 月 12 日。</p>
+            <p class="tml-closing">请在 2 月 1 日前准备好账户、付款方式，并定好同行的人。</p>
+            <div class="tml-actions">
+              <a class="tml-btn tml-btn-solid" href="https://my.tomorrowland.com/" target="_blank" rel="noopener noreferrer">在 Tomorrowland 账户里预注册</a>
+              <a class="tml-btn tml-btn-outline" href="https://www.tomorrowland.com/article/tomorrowland-thailand-2027-announcement/" target="_blank" rel="noopener noreferrer">阅读 2027 官方公告</a>
+            </div>
           </div>
           </div>
           <div class="leg-art" aria-hidden="true"></div>
